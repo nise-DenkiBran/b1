@@ -1,0 +1,7 @@
+<details>
+    <summary style="cursor: pointer; color: var(--card-text-color-main); font-weight: 500;">
+        {{ with .Get 0 }}{{ . }}{{ else }}（展开 / 折叠）{{ end }}
+    </summary>
+    {{ .Inner | markdownify }}
+</details>
+
